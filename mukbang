@@ -1,0 +1,6 @@
+while task.wait(0.1) do
+local args = {
+	7
+}
+game:GetService("ReplicatedStorage"):WaitForChild("Events"):WaitForChild("Spin"):InvokeServer(unpack(args))
+end
